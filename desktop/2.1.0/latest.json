@@ -1,0 +1,31 @@
+{
+  "version": "2.1.0",
+  "notes": "Worktrees get their own page, with every linked worktree's changes in one scroll. A worktree's disk size shows 6 to 9 times sooner on hover, and buttons answer a press.\n\n### Added\n\n- *Worktrees* (⌘2) lists every linked worktree with its details and its changes. The diff opens on the first changed file, and all the changed files read in one scroll.\n- The worktree inspector beside the graph has an *Open in Worktrees* button, and the page shows the same hover card as the sidebar.\n- The sidebar's navigation shortcuts show only while ⌘ is held, and the rail tags each destination with a small key.\n\n### Changed\n\n- Changes, History, Reviews and Issues move to ⌘3, ⌘4, ⌘5 and ⌘6, after the new *Worktrees* on ⌘2.\n- A worktree's disk size shows 6 to 9 times sooner when you hover it: the folder is read in parallel and ahead of the hover, and a newer hover replaces an older read.\n- Frequent actions no longer wait for an animation: the working copy jumps to the clicked file, palettes open at once, and arrow keys move the pipeline graph directly.\n- Every button answers a press, and a press lasts 120 ms instead of 60. Panels grow from the button that opened them, and dialogs animate out.\n- A Jira card or a repository row travels to where you dropped it, a merge slides its banner in, and a copy button confirms with its glyph. Reduce Motion drops the movement.\n- The merge sheet's methods show their fill without a radio. A request behind its target or in conflict leaves that to the banner under the merge bar, which stays on one line.\n\n### Fixed\n\n- Long names, huge counts, empty repositories and 150 % zoom no longer push panes over each other, and nothing moves while data loads.\n- Renaming a branch from its menu puts the cursor in the name field.\n- Deleting a branch removes its worktrees from the lists one by one as each is removed, and a failed removal can be retried. The selected worktree stands out in the light theme.",
+  "pub_date": "2026-12-20T17:22:15Z",
+  "platforms": {
+    "linux-x86_64-appimage": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.1.0/Nori_2.1.0_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbUtlQ1Y4T3ZuVDlvMGJkZDB6NlBWeDJZR3VxeVRrNHlicnlKanNXQlU1UkFWRjRRUTdJQTdYWFRXTVdDNkJjL0FXY0FnSnhYTU1reGhiTTBWTk9SRmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4MTg5CWZpbGU6Tm9yaV8yLjEuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMS4wCjF5WGJDUkQwZnBPb3l5MkttMGE1NEN5aFIrUHp2d1Vqd0pSYVV2ckN5TTJMaFdZUUV2elYxaG9PRVdHZ0VsQXYyZnJOZTNTYkVsVTJQY0VLYml0S0FRPT0K"
+    },
+    "linux-x86_64-deb": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.1.0/Nori_2.1.0_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbUErbTlLQUt2V3ByZ3FKU2o4bG5UZVUzUCtNbG9SMkYvdXQyenF6Q2VxQjZvRjROU09KMk02Slgrc2VHNkdzSndOMEZlTFhnZlpvY25DQ1N0MXNib3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4MTg5CWZpbGU6Tm9yaV8yLjEuMF9hbWQ2NC5kZWIJdmVyc2lvbjoyLjEuMAoydnNQZ0s4RFJiTXA1dGcvTm1HaUd1Yi8rcHdXMmNUL2lCZVlIUjhnL21RTDJxUiswdU43ZHNjQUhMeHdBeEpWc0M1UXdhOFRhNTM2UVdTeWs3cDVCUT09Cg=="
+    },
+    "linux-x86_64-rpm": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.1.0/Nori-2.1.0-1.x86_64.rpm",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbUx0VkVTQ0lZa3ZQeWlRNHNGQVdvUXNuZmtia3RvQUdyQzVFNnljSEFROEZ0V01qSG5ldm5vN1lKT1NxdVY4MkI4T1dKTUMxOWJEcW9SZ3hld1BXdmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4MTg5CWZpbGU6Tm9yaS0yLjEuMC0xLng4Nl82NC5ycG0JdmVyc2lvbjoyLjEuMApqUWI4S2lUamgxc1BqdXozYWVrVDdOYzAwa3d2YmhhaFo5NTIrakw1QkpZRGlwaldTSk4ycW5jWWlTcmIvMkpSY1o2ZUtBVVpVdjF0eFI4bzVYN2hCUT09Cg=="
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.1.0/Nori_2.1.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbUhkS093eFZpdnpzdEkrc2RhTzVSR1ZZbTFPYkdMNW91SUtvOGo2UVkxOFRrcFcvbjlwMlRLRW1zZk41R2ZVM3BYU3M3S25RRDd4bCtBYjNYMW9mTmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4OTk3CWZpbGU6Tm9yaV8yLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjAKeVNPZHU1eldlNHBoUnM2cmF6NEpwOWh3ZDJBQmp0TUtwR2JLYkVKQ2NSUTMvRFVRdGJOYXEwQjZpKy9LZk9qd25iNm1DNXZEWTk4SUN3NGxjRWJzQnc9PQo="
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.1.0/Nori_2.1.0_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbUtlQ1Y4T3ZuVDlvMGJkZDB6NlBWeDJZR3VxeVRrNHlicnlKanNXQlU1UkFWRjRRUTdJQTdYWFRXTVdDNkJjL0FXY0FnSnhYTU1reGhiTTBWTk9SRmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4MTg5CWZpbGU6Tm9yaV8yLjEuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMS4wCjF5WGJDUkQwZnBPb3l5MkttMGE1NEN5aFIrUHp2d1Vqd0pSYVV2ckN5TTJMaFdZUUV2elYxaG9PRVdHZ0VsQXYyZnJOZTNTYkVsVTJQY0VLYml0S0FRPT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.1.0/Nori_2.1.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbUhkS093eFZpdnpzdEkrc2RhTzVSR1ZZbTFPYkdMNW91SUtvOGo2UVkxOFRrcFcvbjlwMlRLRW1zZk41R2ZVM3BYU3M3S25RRDd4bCtBYjNYMW9mTmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4OTk3CWZpbGU6Tm9yaV8yLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjAKeVNPZHU1eldlNHBoUnM2cmF6NEpwOWh3ZDJBQmp0TUtwR2JLYkVKQ2NSUTMvRFVRdGJOYXEwQjZpKy9LZk9qd25iNm1DNXZEWTk4SUN3NGxjRWJzQnc9PQo="
+    }
+  }
+}

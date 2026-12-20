@@ -6,6 +6,37 @@
     <description>Signed update feed for Nori.</description>
     <language>en</language>
     <item>
+      <title>Nori 2.1.0</title>
+      <pubDate>Sun, 20 Dec 2026 17:35:43 +0000</pubDate>
+      <sparkle:version>89</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="markdown"><![CDATA[Worktrees get their own page, with every linked worktree's changes in one scroll. A worktree's disk size shows 6 to 9 times sooner on hover, and buttons answer a press.
+
+### Added
+
+- *Worktrees* (⌘2) lists every linked worktree with its details and its changes. The diff opens on the first changed file, and all the changed files read in one scroll.
+- The worktree inspector beside the graph has an *Open in Worktrees* button, and the page shows the same hover card as the sidebar.
+- The sidebar's navigation shortcuts show only while ⌘ is held, and the rail tags each destination with a small key.
+
+### Changed
+
+- Changes, History, Reviews and Issues move to ⌘3, ⌘4, ⌘5 and ⌘6, after the new *Worktrees* on ⌘2.
+- A worktree's disk size shows 6 to 9 times sooner when you hover it: the folder is read in parallel and ahead of the hover, and a newer hover replaces an older read.
+- Frequent actions no longer wait for an animation: the working copy jumps to the clicked file, palettes open at once, and arrow keys move the pipeline graph directly.
+- Every button answers a press, and a press lasts 120 ms instead of 60. Panels grow from the button that opened them, and dialogs animate out.
+- A Jira card or a repository row travels to where you dropped it, a merge slides its banner in, and a copy button confirms with its glyph. Reduce Motion drops the movement.
+- The merge sheet's methods show their fill without a radio. A request behind its target or in conflict leaves that to the banner under the merge bar, which stays on one line.
+
+### Fixed
+
+- Long names, huge counts, empty repositories and 150 % zoom no longer push panes over each other, and nothing moves while data loads.
+- Renaming a branch from its menu puts the cursor in the name field.
+- Deleting a branch removes its worktrees from the lists one by one as each is removed, and a failed removal can be retried. The selected worktree stands out in the light theme.]]></description>
+      <enclosure url="https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.1.0/Nori-arm64.dmg" sparkle:edSignature="BYWN54mljrGRpGUOUCzg/i6ATHaz3+LpOOunh2NOb2+Kwr8o0TRpwj0yy0Ie7rmDqeVrwTwHB30qTLy0BYvsAA==" length="21962189" type="application/octet-stream" sparkle:os="macos" />
+    </item>
+    <item>
       <title>Nori 2.0.0</title>
       <pubDate>Wed, 16 Dec 2026 16:12:18 +0000</pubDate>
       <sparkle:version>88</sparkle:version>
@@ -759,6 +790,6 @@ release also closes the data-loss and security issues found before the public la
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 5T9xNu9/f/Y6gQmzn/wI0KITGOrL/Xf2UsK6cs/sAYtvQRhxchMbGVgdj5MDi+lJYXOGnkoFtNSalv0ARnFTCg==
-length: 70536
+edSignature: STs45YUaveaV8+dkSjv7uaVFiM1ltEH16p+GdO7dDQdxUOYBtzi998uNATEElHdZk/pfDwQ5JCoGEt5qExl0Cw==
+length: 73223
 -->
