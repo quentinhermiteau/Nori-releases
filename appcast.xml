@@ -6,6 +6,38 @@
     <description>Signed update feed for Nori.</description>
     <language>en</language>
     <item>
+      <title>Nori 2.2.0</title>
+      <pubDate>Wed, 23 Dec 2026 10:03:29 +0000</pubDate>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="markdown"><![CDATA[The commit graph reads from left to right and shows which branches have an open pull or merge request. And it snows in Nori until January 15.
+
+### Added
+
+- A *Winter* theme, on until January 15: snow falls over the window and settles on the cards. Turn it off in Settings ▸ Appearance. It stops under Reduce Motion and when Nori is in the background.
+- A branch with an open pull or merge request shows an icon in its badge: green, or red for failing checks, conflicts or requested changes. The tooltip says why. Drafts show nothing.
+- In the *Tabs* layout, right-click a tab to *Pin Repository* or *Close Repository*.
+- The Pro trial page has an optional, unticked box to receive Nori product updates.
+
+### Changed
+
+- In the graph, each branch badge and message starts right after the rightmost lane of its row. The column header and column resizing are gone, as are the lines between rows.
+- The checked-out branch has a filled badge, a bold commit subject and a tint of its lane colour across the row.
+- One click on a branch badge opens its commit; a double click still checks it out.
+- A vertical scroll works over the graph lanes, and a sideways scroll follows the system direction and stops at the last lane.
+- Repositories and tabs follow the pointer while you drag them, and the others slide aside to make room.
+- Reviews has a new icon, the same as the request icon on branch badges.
+
+### Fixed
+
+- The panel that unfolds a row's other branches stays open while you move down to click one.
+- When creating a Jira issue, the parent picker lists open issues before you type anything.
+- In light, separators in the sidebar, Settings and the status bar are visible again.]]></description>
+      <enclosure url="https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.2.0/Nori-arm64.dmg" sparkle:edSignature="9oX+XblGhnsFE3ZRt4rMOtsNTW4si5Fd0o4Nv0xazhI1+AY/QbXKJNMVxFzAPZtBXjoo8gXOBEkx7p7iFcn1AQ==" length="22082364" type="application/octet-stream" sparkle:os="macos" />
+    </item>
+    <item>
       <title>Nori 2.1.0</title>
       <pubDate>Sun, 20 Dec 2026 17:35:43 +0000</pubDate>
       <sparkle:version>89</sparkle:version>
@@ -790,6 +822,6 @@ release also closes the data-loss and security issues found before the public la
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: STs45YUaveaV8+dkSjv7uaVFiM1ltEH16p+GdO7dDQdxUOYBtzi998uNATEElHdZk/pfDwQ5JCoGEt5qExl0Cw==
-length: 73223
+edSignature: E+o36inlblmIEnvZdWcka41HDYQ63Uq1Vs+zq3C7e6uLhzeCElOPO36PFtXwX+BGxcTg7pB2nKKggF1zcT5YDA==
+length: 75641
 -->

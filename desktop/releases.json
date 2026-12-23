@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "version": "91",
+      "displayVersion": "2.2.0",
+      "pubDate": "2026-12-23T09:59:07Z",
+      "notes": "The commit graph reads from left to right and shows which branches have an open pull or merge request. And it snows in Nori until January 15.\n\n### Added\n\n- A *Winter* theme, on until January 15: snow falls over the window and settles on the cards. Turn it off in Settings ▸ Appearance. It stops under Reduce Motion and when Nori is in the background.\n- A branch with an open pull or merge request shows an icon in its badge: green, or red for failing checks, conflicts or requested changes. The tooltip says why. Drafts show nothing.\n- In the *Tabs* layout, right-click a tab to *Pin Repository* or *Close Repository*.\n- The Pro trial page has an optional, unticked box to receive Nori product updates.\n\n### Changed\n\n- In the graph, each branch badge and message starts right after the rightmost lane of its row. The column header and column resizing are gone, as are the lines between rows.\n- The checked-out branch has a filled badge, a bold commit subject and a tint of its lane colour across the row.\n- One click on a branch badge opens its commit; a double click still checks it out.\n- A vertical scroll works over the graph lanes, and a sideways scroll follows the system direction and stops at the last lane.\n- Repositories and tabs follow the pointer while you drag them, and the others slide aside to make room.\n- Reviews has a new icon, the same as the request icon on branch badges.\n\n### Fixed\n\n- The panel that unfolds a row's other branches stays open while you move down to click one.\n- When creating a Jira issue, the parent picker lists open issues before you type anything.\n- In light, separators in the sidebar, Settings and the status bar are visible again.",
+      "manifestUrl": "https://raw.githubusercontent.com/quentinhermiteau/Nori-releases/main/desktop/2.2.0/latest.json"
+    },
+    {
       "version": "89",
       "displayVersion": "2.1.0",
       "pubDate": "2026-12-20T17:22:15Z",

@@ -1,0 +1,31 @@
+{
+  "version": "2.2.0",
+  "notes": "The commit graph reads from left to right and shows which branches have an open pull or merge request. And it snows in Nori until January 15.\n\n### Added\n\n- A *Winter* theme, on until January 15: snow falls over the window and settles on the cards. Turn it off in Settings ▸ Appearance. It stops under Reduce Motion and when Nori is in the background.\n- A branch with an open pull or merge request shows an icon in its badge: green, or red for failing checks, conflicts or requested changes. The tooltip says why. Drafts show nothing.\n- In the *Tabs* layout, right-click a tab to *Pin Repository* or *Close Repository*.\n- The Pro trial page has an optional, unticked box to receive Nori product updates.\n\n### Changed\n\n- In the graph, each branch badge and message starts right after the rightmost lane of its row. The column header and column resizing are gone, as are the lines between rows.\n- The checked-out branch has a filled badge, a bold commit subject and a tint of its lane colour across the row.\n- One click on a branch badge opens its commit; a double click still checks it out.\n- A vertical scroll works over the graph lanes, and a sideways scroll follows the system direction and stops at the last lane.\n- Repositories and tabs follow the pointer while you drag them, and the others slide aside to make room.\n- Reviews has a new icon, the same as the request icon on branch badges.\n\n### Fixed\n\n- The panel that unfolds a row's other branches stays open while you move down to click one.\n- When creating a Jira issue, the parent picker lists open issues before you type anything.\n- In light, separators in the sidebar, Settings and the status bar are visible again.",
+  "pub_date": "2026-12-23T09:59:07Z",
+  "platforms": {
+    "linux-x86_64-appimage": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.2.0/Nori_2.2.0_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbVBhbEVSY2EyWFBySGUyMGhEUkNXa3V5QmVFaE9YVUVuNVBCNll0ZDhUTkZlc25qZEZGWjBUbFJHUkphN092dVYrUFVrMnROWWVmZ2ptY0IyemVRSmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIwOTU1CWZpbGU6Tm9yaV8yLjIuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMi4wCnJFbkVsK0wxNFhWenFvbnAveXhCSGxwTmVxeG1wZzJiRFNvV0pBSzlTQWdtTUNWenhpSFJGNHJDakF0bEMxM09IdkVrbG91YkZpMGVheTVjRkJzMURnPT0K"
+    },
+    "linux-x86_64-deb": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.2.0/Nori_2.2.0_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbUgzL0NvcWJBMnFGc2RXMFNtSjRmZ2tTbmsvN1IzZmU0SFEzQ2k4Q2ViWEJkS2lBNkFwYXNtQXlQTEt2UkVqNlJZQnFYT1Z1L01jMjN4Ui9ldytuQkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIwOTU1CWZpbGU6Tm9yaV8yLjIuMF9hbWQ2NC5kZWIJdmVyc2lvbjoyLjIuMAoyUVlpREpPczhTOFJ4SUdwZmY0bzBXZWRjcjYxQXBydVJNd3c1WTZDZW1kOHlCbWFVblJlRTZ0bkpVbnN2SDYwa1NIeGRGWWNWdXVpOVFjQzZTWVdBUT09Cg=="
+    },
+    "linux-x86_64-rpm": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.2.0/Nori-2.2.0-1.x86_64.rpm",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbVBHRUJLQUVwVmFXOGU2czZtanFLdHZMcDV0OUdIL3pvVjVtb0xxOWkyRmZwWnoyQTRad1I4QjlSckV5ano2czFKWk9iSEtRWjV6MkgvbnZvaXo1dHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIwOTU1CWZpbGU6Tm9yaS0yLjIuMC0xLng4Nl82NC5ycG0JdmVyc2lvbjoyLjIuMApzMmhrc1pITlFzaGJobWFpZmF6dzNFdTI2TEtvb0kxMXBDZFFXKzN0aHgzTmZ1N3dqTHloYnZlYi9Qd3BFWDlYRWl5ZzRsMWpWVWdtVVFhdTZRQkVBZz09Cg=="
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.2.0/Nori_2.2.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbU5LRWVNTnludklKekhOZ0UzL2t2NFJTclZ4aHdBRUJZcHladlFrUDNGUUhBLzl2VTl3L1ZwUlFFd0NQb3FGTjA5OU40MnRobGhhK1g5Q0RqWUFhTkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIyNzI1CWZpbGU6Tm9yaV8yLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4yLjAKSGJKUk5YbjhZcTFlb0V4Z0VGOU1qSmVpbE00aGJnZXhPT0tPZi9ueHR3NWh1VzQ5bUsyRWtTU2duZzdWdHVjMXBGL00raWNlYld1K29Gb2t1Q0pmQ1E9PQo="
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.2.0/Nori_2.2.0_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbVBhbEVSY2EyWFBySGUyMGhEUkNXa3V5QmVFaE9YVUVuNVBCNll0ZDhUTkZlc25qZEZGWjBUbFJHUkphN092dVYrUFVrMnROWWVmZ2ptY0IyemVRSmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIwOTU1CWZpbGU6Tm9yaV8yLjIuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMi4wCnJFbkVsK0wxNFhWenFvbnAveXhCSGxwTmVxeG1wZzJiRFNvV0pBSzlTQWdtTUNWenhpSFJGNHJDakF0bEMxM09IdkVrbG91YkZpMGVheTVjRkJzMURnPT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/quentinhermiteau/Nori-releases/releases/download/v2.2.0/Nori_2.2.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU1RZbmZUZ3JtbU5LRWVNTnludklKekhOZ0UzL2t2NFJTclZ4aHdBRUJZcHladlFrUDNGUUhBLzl2VTl3L1ZwUlFFd0NQb3FGTjA5OU40MnRobGhhK1g5Q0RqWUFhTkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIyNzI1CWZpbGU6Tm9yaV8yLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4yLjAKSGJKUk5YbjhZcTFlb0V4Z0VGOU1qSmVpbE00aGJnZXhPT0tPZi9ueHR3NWh1VzQ5bUsyRWtTU2duZzdWdHVjMXBGL00raWNlYld1K29Gb2t1Q0pmQ1E9PQo="
+    }
+  }
+}
